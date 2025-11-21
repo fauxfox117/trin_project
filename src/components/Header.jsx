@@ -5,7 +5,7 @@ function Header() {
   return (
     <div className="header">
       <img className="header__logo" src={headerLogo} alt="App Logo" />
-      <h1 className="header__title">Hello Vite!</h1>
+      <h1 className="header__title">Trinity Norris</h1>
     </div>
   );
 }

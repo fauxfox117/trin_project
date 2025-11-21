@@ -40,3 +40,1344 @@
 .read-the-docs {
   color: #888;
 }
+
+/* Private Chef Component Styles */
+.chef-container {
+  min-height: 100vh;
+  background-color: #fafafa;
+  color: #171717;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Navigation Styles */
+.chef-nav {
+  position: fixed;
+  top: 0;
+  width: 100vh;
+  z-index: 50;
+  background-color: rgba(155, 155, 155, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.chef-nav-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chef-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.chef-logo-icon {
+  width: 2rem;
+  height: 2rem;
+  background: linear-gradient(135deg, #d97706 0%, #e11d48 100%);
+  border-radius: 50%;
+}
+
+.chef-logo-text {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  font-weight: 300;
+}
+
+.chef-desktop-menu {
+  display: none;
+  align-items: center;
+  gap: 3rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  font-weight: 300;
+}
+
+@media (min-width: 768px) {
+  .chef-desktop-menu {
+    display: flex;
+  }
+}
+
+.chef-nav-link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.chef-nav-link:hover {
+  color: #be185d;
+}
+
+.chef-nav-underline {
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: #be185d;
+  transition: width 0.3s ease;
+}
+
+.chef-nav-link:hover .chef-nav-underline {
+  width: 100%;
+}
+
+.chef-cta-button {
+  background-color: #171717;
+  color: #fafafa;
+  padding: 0.625rem 1.5rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+}
+
+.chef-cta-button:hover {
+  background-color: #881337;
+}
+
+.chef-mobile-toggle {
+  display: block;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .chef-mobile-toggle {
+    display: none;
+  }
+}
+
+.chef-mobile-menu {
+  background-color: #fafafa;
+  border-top: 1px solid #e5e5e5;
+}
+
+@media (min-width: 768px) {
+  .chef-mobile-menu {
+    display: none;
+  }
+}
+
+.chef-mobile-menu-content {
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+}
+
+.chef-mobile-link {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+/* Hero Section */
+.chef-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 6rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #fafafa 0%,
+    rgba(254, 242, 242, 0.3) 50%,
+    rgba(255, 251, 235, 0.2) 100%
+  );
+}
+
+.chef-hero-bg-1 {
+  position: absolute;
+  top: 10rem;
+  right: 5rem;
+  width: 24rem;
+  height: 24rem;
+  background: linear-gradient(
+    135deg,
+    rgba(251, 113, 133, 0.1) 0%,
+    rgba(251, 191, 36, 0.1) 100%
+  );
+  border-radius: 50%;
+  filter: blur(48px);
+}
+
+.chef-hero-bg-2 {
+  position: absolute;
+  bottom: 10rem;
+  left: 5rem;
+  width: 31.25rem;
+  height: 31.25rem;
+  background: linear-gradient(
+    45deg,
+    rgba(251, 191, 36, 0.05) 0%,
+    rgba(251, 113, 133, 0.05) 100%
+  );
+  border-radius: 50%;
+  filter: blur(48px);
+}
+
+.chef-hero-content {
+  position: relative;
+  z-index: 10;
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.chef-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .chef-hero-grid {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.chef-hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.chef-hero-text-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.chef-hero-intro {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.chef-hero-line {
+  height: 1px;
+  width: 4rem;
+  background: linear-gradient(90deg, #dc2626 0%, #d97706 100%);
+}
+
+.chef-hero-subtitle {
+  font-size: 0.625rem;
+  letter-spacing: 0.3em;
+  color: #525252;
+  font-weight: 300;
+}
+
+.chef-hero-title-section {
+  position: relative;
+}
+
+.chef-hero-title {
+  font-size: clamp(4rem, 15vw, 7.5rem);
+  line-height: 0.85;
+  font-weight: 300;
+  letter-spacing: -0.05em;
+  margin-bottom: 1rem;
+}
+
+.chef-hero-bg-letter {
+  position: absolute;
+  top: -2rem;
+  left: -2rem;
+  font-size: clamp(8rem, 25vw, 12.5rem);
+  font-weight: 700;
+  color: rgba(136, 19, 55, 0.05);
+  z-index: -1;
+}
+
+.chef-hero-tagline-section {
+  position: relative;
+  display: inline-block;
+}
+
+.chef-hero-tagline {
+  font-size: 1.5rem;
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.05em;
+  color: #404040;
+  font-family: Georgia, serif;
+}
+
+.chef-hero-accent-line {
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 6rem;
+  height: 4px;
+  background: linear-gradient(90deg, #d97706 0%, #dc2626 100%);
+}
+
+.chef-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 2rem;
+}
+
+.chef-hero-cta {
+  position: relative;
+  background-color: #171717;
+  color: #fafafa;
+  padding: 1rem 2.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+.chef-hero-cta:hover {
+  background-color: #881337;
+}
+
+.chef-hero-cta-text {
+  position: relative;
+  z-index: 10;
+}
+
+.chef-hero-cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #dc2626 0%, #d97706 100%);
+  transform: translateY(100%);
+  transition: transform 0.5s ease;
+}
+
+.chef-hero-cta:hover .chef-hero-cta-overlay {
+  transform: translateY(0);
+}
+
+.chef-hero-portfolio {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: #525252;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.chef-hero-portfolio:hover {
+  color: #be185d;
+}
+
+.chef-hero-arrow {
+  margin-left: 0.5rem;
+  transition: margin-left 0.3s ease;
+}
+
+.chef-hero-portfolio:hover .chef-hero-arrow {
+  margin-left: 1rem;
+}
+
+.chef-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding-top: 3rem;
+  border-top: 1px solid #e5e5e5;
+}
+
+.chef-stat {
+  text-align: left;
+}
+
+.chef-stat-number {
+  font-size: 1.875rem;
+  font-weight: 300;
+  margin-bottom: 0.25rem;
+}
+
+.chef-stat-label {
+  font-size: 0.625rem;
+  letter-spacing: 0.2em;
+  color: #525252;
+}
+
+.chef-hero-image {
+  position: relative;
+}
+
+.chef-hero-image-container {
+  position: relative;
+}
+
+.chef-hero-image-main {
+  aspect-ratio: 3/4;
+  background: linear-gradient(135deg, #e5e5e5 0%, #f5f5f5 50%, #fecaca 100%);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.chef-hero-image-overlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.2;
+  mix-blend-mode: overlay;
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.02) 2px,
+    rgba(0, 0, 0, 0.02) 4px
+  );
+}
+
+.chef-hero-image-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a3a3a3;
+  font-size: 0.75rem;
+  font-style: italic;
+  padding: 3rem;
+  text-align: center;
+}
+
+.chef-hero-image-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(23, 23, 23, 0.2) 100%
+  );
+}
+
+.chef-hero-image-accent-1 {
+  position: absolute;
+  bottom: -2rem;
+  right: -2rem;
+  width: 12rem;
+  height: 12rem;
+  background: linear-gradient(135deg, #fbbf24 0%, #dc2626 100%);
+  z-index: -1;
+  opacity: 0.8;
+}
+
+.chef-hero-image-accent-2 {
+  position: absolute;
+  top: -2rem;
+  left: -2rem;
+  width: 8rem;
+  height: 8rem;
+  border: 2px solid #171717;
+}
+
+.chef-hero-vertical-text {
+  position: absolute;
+  right: 3rem;
+  top: 50%;
+  transform: translateY(-50%) rotate(-90deg);
+  transform-origin: center;
+  font-size: 0.625rem;
+  letter-spacing: 0.3em;
+  color: #a3a3a3;
+}
+
+/* Statement Section */
+.chef-statement {
+  position: relative;
+  padding: 10rem 2rem;
+  background-color: #171717;
+  color: #fafafa;
+  overflow: hidden;
+}
+
+.chef-statement-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.05;
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 60px,
+    rgba(255, 255, 255, 0.03) 60px,
+    rgba(255, 255, 255, 0.03) 120px
+  );
+}
+
+.chef-statement-content {
+  max-width: 80rem;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+}
+
+.chef-statement-text {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.chef-statement-header {
+  display: inline-block;
+}
+
+.chef-statement-label {
+  font-size: 0.625rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 2rem;
+  color: #f59e0b;
+}
+
+.chef-statement-title-1 {
+  font-size: clamp(3.5rem, 10vw, 5rem);
+  font-weight: 300;
+  line-height: 0.9;
+  margin-bottom: 1.5rem;
+}
+
+.chef-statement-title-2-container {
+  position: relative;
+  display: inline-block;
+}
+
+.chef-statement-title-2 {
+  font-size: clamp(4.5rem, 12vw, 6rem);
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.05em;
+  background: linear-gradient(90deg, #f59e0b 0%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-family: Georgia, serif;
+}
+
+.chef-statement-title-underline {
+  position: absolute;
+  bottom: -1rem;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: linear-gradient(90deg, #f59e0b 0%, #ec4899 100%);
+}
+
+.chef-statement-quote-section {
+  max-width: 48rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-top: 2rem;
+}
+
+.chef-statement-quote {
+  font-size: 1.5rem;
+  font-style: italic;
+  color: #d4d4d4;
+  font-family: Georgia, serif;
+}
+
+.chef-statement-attribution {
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  color: #d4d4d4;
+}
+
+.chef-statement-scroll-indicator {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.chef-statement-scroll-line {
+  width: 1px;
+  height: 5rem;
+  background: linear-gradient(180deg, #f59e0b 0%, transparent 100%);
+}
+
+/* Services Section */
+.chef-services {
+  padding: 10rem 2rem;
+  background: linear-gradient(135deg, #fffbeb 0%, #fafafa 50%, #fef2f2 100%);
+}
+
+.chef-services-content {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.chef-services-header {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8rem;
+  align-items: center;
+  margin-bottom: 8rem;
+}
+
+@media (min-width: 768px) {
+  .chef-services-header {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.chef-services-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.chef-services-label {
+  font-size: 0.625rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 1rem;
+  color: #525252;
+}
+
+.chef-services-title {
+  font-size: clamp(3.5rem, 8vw, 4.5rem);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.chef-services-title-accent {
+  background: linear-gradient(90deg, #be185d 0%, #a16207 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 400;
+}
+
+.chef-services-line {
+  height: 1px;
+  width: 6rem;
+  background: linear-gradient(90deg, #dc2626 0%, #d97706 100%);
+}
+
+.chef-services-description {
+  font-size: 1.125rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #404040;
+}
+
+.chef-services-hero-image {
+  position: relative;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, #e5e5e5 0%, #fecaca 100%);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.chef-services-hero-overlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.1;
+  mix-blend-mode: multiply;
+  background-image: repeating-radial-gradient(
+    circle at 50% 50%,
+    transparent 0,
+    rgba(0, 0, 0, 0.05) 10px,
+    transparent 20px
+  );
+}
+
+.chef-services-hero-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a3a3a3;
+  font-size: 0.75rem;
+}
+
+.chef-services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .chef-services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.chef-service-card {
+  position: relative;
+  background-color: white;
+  padding: 2.5rem;
+  transition: all 0.5s ease;
+  border: 1px solid #e5e5e5;
+}
+
+.chef-service-card:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.chef-service-accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+}
+
+.chef-service-accent-rose {
+  background: linear-gradient(90deg, #dc2626 0%, #be185d 100%);
+}
+
+.chef-service-accent-amber {
+  background: linear-gradient(90deg, #d97706 0%, #a16207 100%);
+}
+
+.chef-service-accent-dark {
+  background: linear-gradient(90deg, #404040 0%, #171717 100%);
+}
+
+.chef-service-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.chef-service-number {
+  font-size: 3rem;
+  font-weight: 300;
+  color: #d4d4d4;
+}
+
+.chef-service-title {
+  font-size: 1.25rem;
+  letter-spacing: 0.15em;
+  font-weight: 300;
+}
+
+.chef-service-description {
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #525252;
+}
+
+.chef-service-link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.625rem;
+  letter-spacing: 0.2em;
+  color: #171717;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.chef-service-card:hover .chef-service-link {
+  color: #be185d;
+}
+
+.chef-service-arrow {
+  margin-left: 0.5rem;
+  transition: margin-left 0.3s ease;
+}
+
+.chef-service-card:hover .chef-service-arrow {
+  margin-left: 1rem;
+}
+
+/* Portfolio Section */
+.chef-portfolio {
+  padding: 10rem 2rem;
+  background-color: #171717;
+  color: #fafafa;
+}
+
+.chef-portfolio-content {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.chef-portfolio-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 5rem;
+}
+
+.chef-portfolio-label {
+  font-size: 0.625rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 1rem;
+  color: #f59e0b;
+}
+
+.chef-portfolio-title {
+  font-size: clamp(3rem, 8vw, 4rem);
+  font-weight: 300;
+  font-style: italic;
+  font-family: Georgia, serif;
+}
+
+.chef-portfolio-view-all {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: #fafafa;
+  text-decoration: none;
+  border-bottom: 1px solid #fafafa;
+  padding-bottom: 0.25rem;
+  transition: all 0.3s ease;
+}
+
+.chef-portfolio-view-all:hover {
+  border-bottom-color: #f59e0b;
+  color: #f59e0b;
+}
+
+.chef-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.chef-portfolio-item {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chef-portfolio-image {
+  aspect-ratio: 3/4;
+  background: linear-gradient(135deg, #262626 0%, #404040 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.chef-portfolio-image-overlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.2;
+  mix-blend-mode: overlay;
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 1px,
+    rgba(255, 255, 255, 0.02) 1px,
+    rgba(255, 255, 255, 0.02) 2px
+  );
+}
+
+.chef-portfolio-image-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #525252;
+  font-size: 0.625rem;
+}
+
+.chef-portfolio-image-hover {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(217, 119, 6, 0) 0%,
+    rgba(225, 29, 72, 0) 100%
+  );
+  transition: all 0.5s ease;
+}
+
+.chef-portfolio-item:hover .chef-portfolio-image-hover {
+  background: linear-gradient(
+    135deg,
+    rgba(217, 119, 6, 0.2) 0%,
+    rgba(225, 29, 72, 0.2) 100%
+  );
+}
+
+.chef-portfolio-caption {
+  font-size: 0.625rem;
+  letter-spacing: 0.25em;
+  color: #a3a3a3;
+  transition: color 0.3s ease;
+}
+
+.chef-portfolio-item:hover .chef-portfolio-caption {
+  color: #f59e0b;
+}
+
+/* About Section */
+.chef-about {
+  padding: 10rem 2rem;
+  background: linear-gradient(135deg, #fef2f2 0%, #fafafa 50%, #fffbeb 100%);
+}
+
+.chef-about-content {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.chef-about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5rem;
+  align-items: flex-start;
+}
+
+@media (min-width: 768px) {
+  .chef-about-grid {
+    grid-template-columns: 5fr 7fr;
+  }
+}
+
+.chef-about-sidebar {
+  position: sticky;
+  top: 8rem;
+}
+
+.chef-about-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.chef-about-label {
+  font-size: 0.625rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 1rem;
+  color: #525252;
+}
+
+.chef-about-title {
+  font-size: clamp(3.5rem, 8vw, 4.5rem);
+  font-weight: 300;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+}
+
+.chef-about-title-accent {
+  font-style: italic;
+  background: linear-gradient(90deg, #be185d 0%, #a16207 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-family: Georgia, serif;
+}
+
+.chef-about-image {
+  position: relative;
+  aspect-ratio: 4/5;
+  background: linear-gradient(135deg, #e5e5e5 0%, #fecaca 100%);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.chef-about-image-overlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.1;
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.02) 2px,
+    rgba(0, 0, 0, 0.02) 4px
+  );
+}
+
+.chef-about-image-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a3a3a3;
+  font-size: 0.75rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.chef-about-image-border {
+  position: absolute;
+  bottom: -2rem;
+  right: -2rem;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #171717;
+  z-index: -1;
+}
+
+.chef-about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  font-size: 1.125rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #404040;
+}
+
+.chef-about-lead {
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+/* chef-about-paragraph uses base text styles from .chef-about-text */
+
+.chef-about-credentials {
+  padding-top: 2rem;
+  border-top: 1px solid #d4d4d4;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chef-about-credential {
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  color: #525252;
+}
+
+.chef-about-credential-label {
+  font-weight: 400;
+  color: #171717;
+}
+
+.chef-about-link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: #171717;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding-top: 1rem;
+}
+
+.chef-about-link:hover {
+  color: #be185d;
+}
+
+.chef-about-link span {
+  margin-left: 0.5rem;
+}
+
+/* Contact Section */
+.chef-contact {
+  position: relative;
+  padding: 10rem 2rem;
+  background-color: #171717;
+  color: #fafafa;
+  overflow: hidden;
+}
+
+.chef-contact-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(136, 19, 55, 0.2) 0%,
+    rgba(146, 64, 14, 0.2) 100%
+  );
+}
+
+.chef-contact-bg-element {
+  position: absolute;
+  top: 5rem;
+  right: 5rem;
+  width: 37.5rem;
+  height: 37.5rem;
+  background: linear-gradient(
+    135deg,
+    rgba(217, 119, 6, 0.1) 0%,
+    rgba(225, 29, 72, 0.1) 100%
+  );
+  border-radius: 50%;
+  filter: blur(48px);
+}
+
+.chef-contact-content {
+  max-width: 64rem;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+.chef-contact-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.chef-contact-label {
+  font-size: 0.625rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 2rem;
+  color: #f59e0b;
+}
+
+.chef-contact-title {
+  font-size: clamp(3.5rem, 10vw, 5rem);
+  font-weight: 300;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.chef-contact-title-accent {
+  display: block;
+  font-style: italic;
+  background: linear-gradient(90deg, #f59e0b 0%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-top: 1rem;
+  font-family: Georgia, serif;
+}
+
+.chef-contact-description {
+  font-size: 1.25rem;
+  font-weight: 300;
+  color: #d4d4d4;
+  max-width: 32rem;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.chef-contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+@media (min-width: 640px) {
+  .chef-contact-actions {
+    flex-direction: row;
+  }
+}
+
+.chef-contact-cta {
+  position: relative;
+  background: linear-gradient(90deg, #d97706 0%, #dc2626 100%);
+  color: #fafafa;
+  padding: 1.25rem 3rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+.chef-contact-cta:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.chef-contact-cta-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.chef-contact-cta-bg {
+  position: absolute;
+  inset: 0;
+  background-color: #fafafa;
+  transform: translateY(100%);
+  transition: transform 0.5s ease;
+}
+
+.chef-contact-cta:hover .chef-contact-cta-bg {
+  transform: translateY(0);
+}
+
+.chef-contact-cta-hover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  color: #171717;
+}
+
+.chef-contact-cta:hover .chef-contact-cta-hover {
+  opacity: 1;
+}
+
+.chef-contact-social {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: #a3a3a3;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chef-contact-social:hover {
+  color: #f59e0b;
+}
+
+/* Footer */
+.chef-footer {
+  background-color: #fafafa;
+  border-top: 1px solid #e5e5e5;
+  padding: 4rem 2rem;
+}
+
+.chef-footer-content {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.chef-footer-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.chef-footer-ticker {
+  overflow: hidden;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 1.5rem 0;
+}
+
+.chef-footer-ticker-text {
+  font-size: 0.625rem;
+  letter-spacing: 0.3em;
+  color: #a3a3a3;
+  white-space: nowrap;
+}
+
+.chef-footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .chef-footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.chef-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chef-footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.chef-footer-logo-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: linear-gradient(135deg, #d97706 0%, #dc2626 100%);
+  border-radius: 50%;
+}
+
+.chef-footer-logo-text {
+  font-size: 0.875rem;
+  letter-spacing: 0.25em;
+}
+
+.chef-footer-description {
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: #525252;
+  line-height: 1.7;
+}
+
+.chef-footer-nav-title,
+.chef-footer-connect-title {
+  font-size: 0.625rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 1rem;
+  color: #a3a3a3;
+}
+
+.chef-footer-nav-links,
+.chef-footer-connect-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.chef-footer-link {
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.chef-footer-link:hover {
+  color: #be185d;
+}
+
+.chef-footer-bottom {
+  padding-top: 2rem;
+  border-top: 1px solid #e5e5e5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  color: #737373;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .chef-footer-bottom {
+    flex-direction: row;
+    gap: 0;
+  }
+}
+
+.chef-footer-legal {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.chef-footer-legal-link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.chef-footer-legal-link:hover {
+  color: #be185d;
+}
